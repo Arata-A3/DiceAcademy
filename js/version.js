@@ -1,7 +1,12 @@
 // 版と変更の記録はここだけに書く（新しいものを先頭に）
 const VERSION_INFO = {
-    version: '1.3',
+    version: '1.4',
     history: [
+        {
+            version: '1.4', date: '2026-12-18', changes: [
+                '軽微な修正',
+            ]
+        },
         {
             version: '1.3', date: '2026-11-29', changes: [
                 'オフラインで使うための保存が、ほかのアプリを開いたときに消えないようにした',
